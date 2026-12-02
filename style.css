@@ -726,7 +726,9 @@ a:focus-visible {
   }
 
   .contact-ways .address-link {
-    align-items: flex-start;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
     padding: 10px;
     font-size: 15px;
   }
