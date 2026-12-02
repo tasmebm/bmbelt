@@ -576,8 +576,9 @@ a:focus-visible {
   display: inline-flex;
   width: 100%;
   min-height: 50px;
-  justify-content: flex-start;
-  text-align: right;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
   color: #333;
   font-size: 17px;
   font-weight: 500;
