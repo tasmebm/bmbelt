@@ -12,3 +12,5 @@ exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
+plugins:
+  - jekyll-sitemap
